@@ -1,0 +1,28 @@
+{
+  "name": "gen-ai",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000G\u0000E\u0000N\u0000-\u0000A\u0000i\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishipandey02/GEN-Ai.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/rishipandey02/GEN-Ai/issues"
+  },
+  "homepage": "https://github.com/rishipandey02/GEN-Ai#readme",
+  "dependencies": {
+    "@langchain/core": "^1.5.5",
+    "@langchain/groq": "^1.3.4",
+    "dotenv": "^18.0.10",
+    "langchain": "^1.6.12",
+    "readline": "^1.3.0"
+  }
+}
